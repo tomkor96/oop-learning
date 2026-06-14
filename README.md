@@ -24,9 +24,7 @@ Każda lekcja dodaje nowy element, korzystając z poznanego materiału.
 - Python 3.8+
 - Podstawy Pythona: zmienne, funkcje, listy, słowniki, pętle
 - Dowolny edytor kodu (VS Code, PyCharm, Notepad++)
-- Asystent AI (Claude, ChatGPT, Gemini lub inny)
-
-Nie masz jeszcze asystenta AI? Zarejestruj się na [claude.ai](https://claude.ai) lub skorzystaj z [ChatGPT](https://chatgpt.com) – oba działają świetnie.
+- Asystent AI (Claude, Opencode (z dowolną licencją lub w darmowej wersji) lub inny)
 
 ---
 
@@ -112,9 +110,9 @@ python-oop-course/
 ## Wskazówki
 
 - **Nie pędź.** Każda lekcja to ~20–30 minut. Lepiej zrozumieć jedną lekcję dobrze niż przebiec przez cztery powierzchownie.
-- **Pisz kod samodzielnie.** Kopiowanie rozwiązań mija się z celem – OOP trzeba przepisać ręcznie kilka razy żeby wejść w krew.
+- **Pisz kod samodzielnie.** Kopiowanie rozwiązań mija się z celem.
 - **Pytaj asystenta.** Jeśli coś jest niejasne, powiedz: *„Nie rozumiem X, wyjaśnij inaczej"*. Asystent dostosuje wytłumaczenie.
-- **Wracaj po poprawki.** Asystent nie zalicza za cenę – jeśli coś nie gra, wróć i popraw.
+- **Wracaj po poprawki.** Asystent nie zalicza przy błędnych rozwiązaniach – jeśli coś nie gra, wróć i popraw.
 
 ---
 
